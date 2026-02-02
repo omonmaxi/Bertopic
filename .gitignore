@@ -2,6 +2,12 @@
 .env
 .env.*
 
+.env
+dev/.env
+prod/.env
+
+
+
 # Virtual environments
 .venv
 venv/

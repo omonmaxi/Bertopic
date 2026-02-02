@@ -1,0 +1,14 @@
+
+# .dockerignore so Docker never copies secrets:
+
+.env
+dev/
+dev/.env
+prod/.env
+.venv
+__pycache__/
+.git
+*.pyc
+
+
+
